@@ -11,44 +11,48 @@ ignored, so drafts fall back to the generic voice rules until you populate it.
 
 ## Status
 
-- filled: no
-- source: template
-- updated: --
+- filled: yes
+- source: user-provided (Darin Kazim)
+- updated: 2026-08-08
 
 ## 1. Voice fingerprint
 
 How your writing actually sounds. Be specific; examples beat adjectives.
 
-- Sentence rhythm: (e.g. mostly short, one long every few lines; or steady medium)
-- Signature openers: (lines/phrases you tend to start with)
-- Punctuation habits: (e.g. you use `..` as a soft pause; you never use em dashes)
-- Words and phrases you use a lot:
-- Words and phrases you NEVER use: (banned vocab, cliches you hate)
-- Emoji: (none / one occasionally / which ones)
-- Formatting: (one idea per line? lists? no hashtags?)
+- Sentence rhythm: not specified — fall back to default English voice rules (see root `references/voice-rules.md`)
+- Signature openers: not specified
+- Punctuation habits: default English voice rules apply as-is (no em dashes, no AI-vocabulary blocklist words)
+- Words and phrases you use a lot: not specified
+- Words and phrases you NEVER use: for Arabic content, avoid stiff/corporate HR jargon and literal-translation phrasing that reads as AI-generated
+- Emoji: not specified
+- Formatting: finished, complete posts only — not outlines, frameworks, or "here are 3 angles." One strong draft, ready to post or lightly edit
 
 ## 2. Who you are and who you write for
 
-- You are: (role, what you build/do, one line)
-- Your audience (ICP): (who you want reading and engaging)
-- Your content pillars: (2-4 recurring themes you post about)
+- You are: Employee Experience Specialist at Salla (Saudi e-commerce platform). Work spans people analytics, onboarding program management, HR reporting, and engagement survey analysis.
+- Your audience (ICP): HR/people leaders and non-analyst leaders who need data translated into a narrative they can act on
+- Your content pillars:
+  - HR/people-analytics trends: Job Hugging, AI + human judgment in HR decisions, Internal Mobility, Skills-Based Hiring
+  - Onboarding program design and execution (grounded in real Makkah Office onboarding work)
+  - HR reporting and dashboards — translating data into a narrative a non-analyst leader would act on
+  - Engagement survey findings — what the numbers mean, not just what they are
 
 ## 3. Hard rules (always / never)
 
-- Always: (e.g. one concrete number per post; first-person; end on a real question)
-- Never: (e.g. no engagement-bait, no "in today's fast-paced world", no naming competitors)
+- Always: ground claims in something concrete — a real data point, a specific program detail, a named framework, not generic HR-influencer platitudes; post primarily in English
+- Always: use Arabic where it fits naturally — commenting on or replying to Arabic-language posts, or when a post is specifically aimed at an Arabic-speaking audience
+- Never: generic HR-influencer platitudes; stiff/corporate Arabic HR jargon or literal-translation phrasing (for Arabic content)
+- Note: growth-hacking hook formulas (RIP-obituary, curiosity-gap bait) are fair game — use judgment on which fits a credible HR-practitioner voice
 
 ## 4. Links and CTA
 
-- Primary link you point people to:
-- Where it goes: (in the first comment, in bio, etc.)
-- Your CTA style: (soft invite / direct ask / none)
+- Primary link you point people to: not specified
+- Where it goes: not specified
+- Your CTA style: not specified
 
 ## 5. Signature examples
 
 Paste 2-4 of your own real lines or short posts that sound most like you. The
 writing skills mirror the rhythm and word choice of these, not a generic voice.
 
--
--
--
+- (none supplied yet — add real lines/posts here to sharpen the match)
